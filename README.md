@@ -100,6 +100,7 @@ Back of the ComPAN unit has I/O connectors:
 - Interfejs FD - FDD/ HDD connector,
 - Teletype - teletype,
 - 2x RS-232C - RS-232C- handled by 8080CPU board.
+  
 ## 8-bit CPU (i8080) BOARD
 This board comes with i8080 CPU, i8224 clock generator, i8228 system controller and system ROM. This board also has 2k of SRAM used to test the system on boot even if RAM on RAM Board has failed (Common RAM error).
 The DMA handling and expansion of address bus (16 --> 21) happens to this board. i8257 DMA controller and 7 i8212 are responsible for it. Each DMA channel got it's own 8-bit I/O port (8212), 8257 supplies the system with 4 DMA channels. The i8080 board is equiped with i8259 IRQ controller, the system has 8 IRQs. 
@@ -114,7 +115,10 @@ Address decoding/ select logic is made on 5 82S129 (256x4 PROM) and one 74138.
 <img src="https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/PROM_DUMPS/PROCESOR_8080/8080_PROM.jpg" />
 </p>
 
-
+## SECOND 8080 BOARD
+In November of 2026 I got another 8080 CPU board for ComPAN 8/16. 
+The board got many bodge wires that are not present on my origianl 8080 CPU.
+I was able to dump all the eproms from the new board hoping that it would help with the one flakey(giving different reads each time) but the eprom contents differ. The differs are measured in few bits but there are some, only one eprom gave the same read. 
 
 ## VIDEO SUBSYSTEM
 ComPAN comes in a MERA 79xx series terminal case (slightly bigger than standard terminal). The screen is monochrome, known are units with green and amber CRTs. It is said that amber CRTs were B/W with amber coating outside the tube (not phosphor). 
@@ -168,6 +172,11 @@ The BIOS also mentions colour graphic/ XT keyboard and seems to have HDD handlin
 
 
  ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/CPU8088_front.jpg)
+
+
+ ##  Homemade board with unknown purpose
+
+ This board is build on a prototyping board, contains a lot of analogue parts, with only two 8253 and one 8255 on the LSI digital part. It's role is unknows although it might be a simple 4 channel data modem (giving set of 4 quadruple relays and eight bridge rectifiers. 
  
 ## KEYBOARD
 It uses  MERA 7946M-style keyboard or a dedicated keyboard based on MERA 79152PC keyboard. It can also use Zbrojovka Brno 262.3 style keyboard, like in the pictures.
