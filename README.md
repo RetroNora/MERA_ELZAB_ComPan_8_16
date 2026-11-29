@@ -176,7 +176,7 @@ I don't know how many of ComPANs that survived to today are 8/16 model.
 The BIOS also mentions colour graphic/ XT keyboard and seems to have HDD handling procedures. 
 
 
- ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/ComPAN_unknown_board_front.jpg)
+ ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/8088_front.jpg)
 
 
 
@@ -184,7 +184,7 @@ The BIOS also mentions colour graphic/ XT keyboard and seems to have HDD handlin
 
  This board is build on a prototyping board, contains a lot of analogue parts, with only two 8253 and one 8255 on the LSI digital part. It's role is unknows although it might be a simple 4 channel data modem (giving set of 4 quadruple relays and eight bridge rectifiers. 
 
- ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/ComPAN_other_8080_front.jpg)
+  ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/ComPAN_unknown_board_front.jpg)
  
 ## KEYBOARD
 It uses  MERA 7946M-style keyboard or a dedicated keyboard based on MERA 79152PC keyboard. It can also use Zbrojovka Brno 262.3 style keyboard, like in the pictures.
