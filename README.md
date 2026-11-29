@@ -176,7 +176,7 @@ I don't know how many of ComPANs that survived to today are 8/16 model.
 The BIOS also mentions colour graphic/ XT keyboard and seems to have HDD handling procedures. 
 
 
- ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/8088_front.jpg)
+ ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/Hires/CPU8088_front.jpg)
 
 
 
