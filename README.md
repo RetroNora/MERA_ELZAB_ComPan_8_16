@@ -104,7 +104,7 @@ Back of the ComPAN unit has I/O connectors:
 - Drukarka - printer,
 - Interfejs FD - FDD/ HDD connector,
 - Teletype - teletype,
-- 2x RS-232C - RS-232C- handled by 8080CPU board.
+- 2x RS-232C - RS-232C- handled by 8080CPU board (R1 port used for TTY boot).
   
 ## 8-bit CPU (i8080) BOARD
 This board comes with i8080 CPU, i8224 clock generator, i8228 system controller and system ROM. This board also has 2k of SRAM used to test the system on boot even if RAM on RAM Board has failed (Common RAM error).
