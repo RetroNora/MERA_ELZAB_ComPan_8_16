@@ -88,7 +88,7 @@ The I/O board has:
 
   I/O board contains two dip switches (ST5 and ST6) that are used for configuring the system. However, for ST6 the manual is wrong with the polarisation of the switches.
 
-  ST6 - 2 - On - Boot with CRT Console , OFF - Boot with TTY console (R1 RS232-C, 4800 8N2, no parity) - used when VIDEORAM 1 and/or 2 are damaged,
+  ST6 - 2 - On - Boot with CRT Console , OFF - Boot with TTY console (S1 RS232-C, 4800 8N2, no parity) - used when VIDEORAM 1 and/or 2 are damaged,
   ST6 - 3 - On - Normal boot, OFF - Test mode.
 
 # I/O CONNECTORS
@@ -104,7 +104,7 @@ Back of the ComPAN unit has I/O connectors:
 - Drukarka - printer,
 - Interfejs FD - FDD/ HDD connector,
 - Teletype - teletype,
-- 2x RS-232C - RS-232C- handled by 8080CPU board (R1 port used for TTY boot).
+- 2x RS-232C - RS-232C- handled by 8080CPU board (S1 port used for TTY boot).
   
 ## 8-bit CPU (i8080) BOARD
 This board comes with i8080 CPU, i8224 clock generator, i8228 system controller and system ROM. This board also has 2k of SRAM used to test the system on boot even if RAM on RAM Board has failed (Common RAM error).
