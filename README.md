@@ -86,6 +86,11 @@ The I/O board has:
 - 2x 8255 PPI,
 - 8251 UART,
 
+  I/O board contains two dip switches (ST5 and ST6) that are used for configuring the system. However, for ST6 the manual is wrong with the polarisation of the switches.
+
+  ST6 - 2 - On - Boot with CRT Console , OFF - Boot with TTY console (R1 RS232-C, 4800 8N2, no parity) - used when VIDEORAM 1 and/or 2 are damaged,
+  ST6 - 3 - On - Normal boot, OFF - Test mode.
+
 # I/O CONNECTORS
 
 ![alt text](https://github.com/RetroNora/MERA_ELZAB_ComPan_8_16/blob/main/Pics/ComPAN_IO.jpg)
