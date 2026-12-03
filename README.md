@@ -98,7 +98,7 @@ The I/O board has:
 Back of the ComPAN unit has I/O connectors:
 
 - Klawiatura - keyboard- handled by VIDEORAM1 board,
-- R1, R2 - unknown use, R1 is connected to P2 of 8088 board, R2 to P2 of an empty slot,
+- R1, R2 - two DB25 conectors for user-specific cards, R1 is connected to P2 of 8088 board, R2 to P2 of an empty slot,
 - Dziurkarka - punchtape puncher,
 - Czytnik - punchtape reader,
 - Drukarka - printer,
